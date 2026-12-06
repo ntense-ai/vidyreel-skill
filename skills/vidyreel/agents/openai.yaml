@@ -1,0 +1,4 @@
+interface:
+  display_name: "VidyReel"
+  short_description: "Create and track films and sync shared assets"
+  default_prompt: "Use $vidyreel to turn my idea into a film brief and select files from my local library."
