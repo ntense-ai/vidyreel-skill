@@ -13,7 +13,7 @@ def safe(path, directory=False):
 
 def project_path(root, name):
     if not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,79}", name):
-        raise ValueError("Use a short project name such as garden-invite (lowercase letters, numbers, - or _).")
+        raise ValueError("Use a short project name such as my-first-film (lowercase letters, numbers, - or _).")
     return safe(safe(root / "films", True) / name, True)
 
 

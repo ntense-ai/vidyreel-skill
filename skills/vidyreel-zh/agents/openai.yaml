@@ -1,0 +1,4 @@
+interface:
+  display_name: "VidyReel 简体中文"
+  short_description: "用中文撰写短片创意、管理共享素材、同步项目并下载成片"
+  default_prompt: "请用 $vidyreel-zh 帮我把想法写成短片创意，并从素材库中选择合适的文件。"

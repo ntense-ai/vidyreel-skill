@@ -69,21 +69,25 @@ class Preview(unittest.TestCase):
             run = subprocess.run([sys.executable, str(ROOT / "tools/package.py"), str(self.temp)],
                                  cwd=self.temp, capture_output=True, text=True, check=True)
             return json.loads(run.stdout)
-        manifest = package()
-        self.assertEqual(package(), manifest)
-        archive = self.temp / manifest["artifact"]
-        self.assertEqual(hashlib.sha256(archive.read_bytes()).hexdigest(), manifest["sha256"])
-        with ZipFile(archive) as zipfile:
-            self.assertEqual(set(zipfile.namelist()), {"vidyreel/"+item for item in [
-                "SKILL.md", "agents/openai.yaml", "scripts/vidyreel.py", "scripts/workspace.py",
-                "scripts/check_intent.py", "scripts/client.py", "scripts/updates.py",
-                "references/api.md", "references/sync.md", "references/workspace.md", "references/prompting.md"]})
-            zipfile.extractall(self.temp)
-        self.scripts = self.temp / "vidyreel/scripts"
-        self.assertEqual(json.loads(self.invoke("--json", "version").stdout)["version"], manifest["version"])
-        self.invoke("new", self.root, "garden")
-        (self.root / "films/garden/intent.md").write_text("Garden film")
-        self.invoke("check", self.root, "garden")
+        releases = package()
+        self.assertEqual(package(), releases)
+        self.assertEqual([item["name"] for item in releases], ["vidyreel", "vidyreel-zh"])
+        for manifest in releases:
+            edition = manifest["name"]
+            self.root = self.temp / (edition + "-workspace")
+            archive = self.temp / manifest["artifact"]
+            self.assertEqual(hashlib.sha256(archive.read_bytes()).hexdigest(), manifest["sha256"])
+            with ZipFile(archive) as zipfile:
+                self.assertEqual(set(zipfile.namelist()), {edition+"/"+item for item in [
+                    "SKILL.md", "agents/openai.yaml", "scripts/vidyreel.py", "scripts/workspace.py",
+                    "scripts/check_intent.py", "scripts/client.py", "scripts/updates.py",
+                    "references/api.md", "references/sync.md", "references/workspace.md", "references/prompting.md"]})
+                zipfile.extractall(self.temp)
+            self.scripts = self.temp / edition / "scripts"
+            self.assertEqual(json.loads(self.invoke("--json", "version").stdout)["version"], manifest["version"])
+            self.invoke("new", self.root, "garden")
+            (self.root / "films/garden/intent.md").write_text("花园的早晨。\nKeep this English line.")
+            self.invoke("check", self.root, "garden")
 
     def test_docs(self):
         for path in list(ROOT.glob("*.md")) + list((ROOT / "skills").rglob("*.md")):

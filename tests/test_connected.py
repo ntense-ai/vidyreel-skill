@@ -113,7 +113,7 @@ class Connected(unittest.TestCase):
                 return b'{"tagName":"v0.3.0"}'
             if args[1] == "download":
                 with ZipFile(Path(args[-1]) / "vidyreel-0.3.0.zip", "w") as archive:
-                    archive.writestr("vidyreel/SKILL.md",'---\n  version: "0.3.0"\n---')
+                    archive.writestr("vidyreel/SKILL.md",'---\nname: vidyreel\n  version: "0.3.0"\n---')
                     archive.writestr("vidyreel/scripts/vidyreel.py", "")
         with patch.object(updates, "gh", gh):
             with self.assertRaises(ValueError):
@@ -122,3 +122,36 @@ class Connected(unittest.TestCase):
             result = updates.release(skill, "0.2.0", "v0.3.0")
             self.assertEqual(calls[-1], "attestation")
             self.assertEqual((Path(result["backup"]) / "SKILL.md").read_text(), "original")
+
+    def test_chinese_update_isolated_and_verified(self):
+        skill = self.root / "vidyreel-zh"
+        skill.mkdir()
+        current = skill / "SKILL.md"
+        current.write_text("original")
+        english = self.root / "vidyreel"
+        english.mkdir()
+        (english / "SKILL.md").write_text("English")
+        def gh(*args):
+            if args[1] == "view":
+                return b'{"tagName":"v0.4.0"}'
+            if args[1] == "download":
+                name = args[args.index("--pattern") + 1]
+                self.assertEqual(name, "vidyreel-zh-0.4.0.zip")
+                with ZipFile(Path(args[-1]) / name, "w") as archive:
+                    folder = "vidyreel" if case == "wrong root" else "vidyreel-zh"
+                    identity = "vidyreel" if case == "wrong name" else folder
+                    archive.writestr(folder + "/SKILL.md", f'---\nname: {identity}\nmetadata:\n  version: "0.4.0"\n---')
+                    archive.writestr(folder + "/scripts/vidyreel.py", "")
+            if args[0] == "attestation" and case == "unverified":
+                raise RuntimeError("Verification failed")
+        with patch.object(updates, "gh", gh):
+            for case in ("wrong root", "wrong name", "unverified"):
+                with self.subTest(case=case), self.assertRaises((ValueError, RuntimeError)):
+                    updates.release(skill, "0.3.0", "v0.4.0")
+                self.assertEqual(current.read_text(), "original")
+            case = "approved"
+            result = updates.release(skill, "0.3.0", "v0.4.0")
+            self.assertEqual(Path(result["backup"]).name, ".vidyreel-zh-backup-0.3.0")
+            self.assertEqual((Path(result["backup"]) / "SKILL.md").read_text(), "original")
+            self.assertIn("name: vidyreel-zh", current.read_text())
+            self.assertEqual((english / "SKILL.md").read_text(), "English")

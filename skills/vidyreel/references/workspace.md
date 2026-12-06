@@ -1,6 +1,6 @@
 # Your VidyReel workspace
 
-Ask the skill to “start a film called Garden invite and use the same garden photo as Garden recap”. The skill keeps the picture in Assets and adds it to the new film's selection. You can write the whole idea in plain language.
+Ask the skill to “start a film called Garden party invitation and use the same garden photo as Garden party recap”. The skill keeps the picture in Assets and adds it to the new film's selection. You can write the whole idea in plain language.
 
 Use one workspace per account outside the skill installation. The two top-level folders match the dashboard's **Assets** and **My films**. Here is a populated example.
 
@@ -10,12 +10,12 @@ VidyReel/
 │   ├── garden.jpg
 │   └── piano.wav
 └── films/
-    ├── garden-invite/
+    ├── garden-party-invitation/
     │   ├── intent.md
     │   ├── assets.json
     │   ├── script.md
     │   └── downloads/
-    └── garden-recap/
+    └── garden-party-recap/
         ├── intent.md
         ├── assets.json
         └── downloads/
@@ -29,8 +29,8 @@ Run from the skill directory with Python 3.9 or later. Use a short folder name i
 
 ```sh
 python3 scripts/vidyreel.py setup ~/VidyReel
-python3 scripts/vidyreel.py new ~/VidyReel garden-invite
-python3 scripts/vidyreel.py new ~/VidyReel garden-recap
+python3 scripts/vidyreel.py new ~/VidyReel garden-party-invitation
+python3 scripts/vidyreel.py new ~/VidyReel garden-party-recap
 ```
 
 The first command is optional. New film creates missing folders, a blank intent and an empty selection. Repeating it preserves existing files. The example pictures, recordings and optional script are supplied by the customer.
@@ -39,7 +39,7 @@ The first command is optional. New film creates missing folders, a blank intent 
 
 Choose the files first or skip this step. Keep reusable pictures, audio and text under the shared assets folder. Subfolders are fine. A script specific to one film can also live next to its intent as script.md or script.txt. The skill maintains each film's assets.json from the customer's choices. An empty list `[]` means a text-only film. Never attach the entire library.
 
-For Garden invite the selection might be
+For Garden party invitation the selection might be
 
 ```json
 [
@@ -49,7 +49,7 @@ For Garden invite the selection might be
 ]
 ```
 
-For Garden recap the same picture could guide the style
+For Garden party recap the same picture could guide the style
 
 ```json
 [{"path":"assets/garden.jpg","use":"style"}]
@@ -71,7 +71,7 @@ Remove a selection by editing only that film's list. Preserve the shared file an
 Write the free-form brief in intent.md. Mention the selected filenames where useful. Run the check before sharing your brief.
 
 ```sh
-python3 scripts/vidyreel.py check ~/VidyReel garden-invite
+python3 scripts/vidyreel.py check ~/VidyReel garden-party-invitation
 ```
 
 The check reads the brief and validates paths, names, file types, uses, sizes and counts locally. It prints selected paths without the brief. It cannot certify file contents or online permissions. It never uploads, submits or deletes anything.

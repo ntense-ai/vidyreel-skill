@@ -13,7 +13,7 @@ On first connection, confirm the private workspace location for this account and
 
 Example result after a refresh
 
-> Downloaded 2 new assets and refreshed 3 film briefs. Garden recap has edits here and online. Both copies are available for review.
+> Downloaded 2 new assets and refreshed 3 film briefs. Garden party recap has edits here and online. Both copies are available for review.
 
 ## How to reconcile
 
