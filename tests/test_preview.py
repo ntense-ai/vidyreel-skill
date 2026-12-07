@@ -81,7 +81,8 @@ class Preview(unittest.TestCase):
                 self.assertEqual(set(zipfile.namelist()), {edition+"/"+item for item in [
                     "SKILL.md", "agents/openai.yaml", "scripts/vidyreel.py", "scripts/workspace.py",
                     "scripts/check_intent.py", "scripts/client.py", "scripts/updates.py",
-                    "references/api.md", "references/sync.md", "references/workspace.md", "references/prompting.md"]})
+                    "references/api.md", "references/sync.md", "references/workspace.md", "references/prompting.md",
+                    "references/purposes.md"]})
                 zipfile.extractall(self.temp)
             self.scripts = self.temp / edition / "scripts"
             self.assertEqual(json.loads(self.invoke("--json", "version").stdout)["version"], manifest["version"])

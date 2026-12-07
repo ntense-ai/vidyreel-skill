@@ -1,0 +1,32 @@
+# My own lyrics: “Back to Millbrook”
+
+The lyrics are finished and the writer knows how the music should go. VidyReel sings them as written and adds the pictures.
+
+## Who it's for
+
+Anyone who writes their own lyrics, or has a poem or a set of words handed down in the family.
+
+## Files
+
+| File | What it is | Use it as |
+|---|---|---|
+| intent.md | The brief for VidyReel | Typed in, not uploaded |
+| script.md | The complete lyrics, with section names | Script to follow `script` |
+
+This example has no photos and no recordings.
+
+## What this example shows
+
+- This is the “I've already written it” case. It is the opposite of “A birthday song for Mum”, which gives only an idea.
+- The brief says “don't change a word, don't change the order, don't add or drop a section”. VidyReel follows that, and tells you only if a line cannot be sung.
+- The music is described in some detail: style, speed, voice, and which instruments play in each section. Written this fully, it is followed as given.
+- A place and a person with no photo are described in words and kept the same throughout.
+- The lyrics on screen must match what is sung.
+
+## Make it yours
+
+Replace the lyrics with yours. Put a section name in square brackets before each part, such as [Verse] or [Chorus]. If you don't know music, just say how it should feel.
+
+## Note
+
+The people, village and lyrics in this example are fictional. The lyrics were written for this example.

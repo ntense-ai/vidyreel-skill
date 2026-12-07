@@ -7,7 +7,7 @@ import re
 import sys
 
 sys.dont_write_bytecode = True
-from check_intent import check
+from check_intent import check, notes
 from workspace import TYPES, project_path, safe, selection, setup
 
 SKILL = Path(__file__).resolve().parents[1]
@@ -99,8 +99,14 @@ def run(args):
         return {"path": str(setup(root, getattr(args, "name", None)))}
     if cmd == "check":
         folder = project_path(root, args.name)
-        return {"film": args.name, "characters": check(safe(folder / "intent.md")),
-                "assets": selection(root, args.name)}
+        report = {"film": args.name, "characters": check(safe(folder / "intent.md")),
+                  "assets": selection(root, args.name)}
+        advice = [note for name in ("intent.md", "script.md", "script.txt")
+                  if (folder / name).is_file() and not (folder / name).is_symlink()
+                  for note in notes(folder / name)]
+        if advice:
+            report["notes"] = advice
+        return report
     directory = safe(root / cmd, True)
     if not directory.is_dir():
         raise ValueError("Workspace missing. Run setup for this folder.")

@@ -8,7 +8,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 EDITIONS = ("vidyreel", "vidyreel-zh")
-FILES = ("SKILL.md", "agents/openai.yaml", "references/prompting.md",
+FILES = ("SKILL.md", "agents/openai.yaml", "references/purposes.md", "references/prompting.md",
          "references/workspace.md", "scripts/check_intent.py",
          "scripts/vidyreel.py", "scripts/workspace.py", "scripts/client.py", "scripts/updates.py",
          "references/api.md", "references/sync.md")
