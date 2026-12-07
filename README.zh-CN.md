@@ -28,6 +28,8 @@ npx skills add https://github.com/ntense-ai/vidyreel-skill --skill vidyreel
 
 还可从[最新发行版](https://github.com/ntense-ai/vidyreel-skill/releases/latest)下载 `vidyreel-zh-版本号.zip`，解压到助手的技能目录。保留 `vidyreel-zh` 文件夹名。用 `$vidyreel-zh` 指定中文版，用 `$vidyreel` 指定[英文版](skills/vidyreel/SKILL.md)。两者可单独安装，使用同一套命令和项目格式。
 
+AI 助手可以阅读 [AGENTS.md](AGENTS.md)（英文），了解怎么使用这个项目。
+
 ## 示例
 
 每个示例是一个文件夹，里面是用户交给 VidyReel 的全部内容：一份简短的创意 `intent.md`，需要时再加剧本、照片和录音。文件夹里的 `README.md` 说明这个示例适合谁、怎么改成你自己的。同一组示例也有[英文版](examples/en/README.md)，故事不同。

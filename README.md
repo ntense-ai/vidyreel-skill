@@ -28,6 +28,8 @@ The CLI asks which agents to install the skill for. It installs into the current
 
 You can also extract the matching ZIP from [Releases](https://github.com/ntense-ai/vidyreel-skill/releases/latest) into your agent’s skills directory, keeping the folder name.
 
+AI agents can read [AGENTS.md](AGENTS.md) to learn how to use this project.
+
 Choose [English](skills/vidyreel/SKILL.md) (`$vidyreel`) or [Simplified Chinese](skills/vidyreel-zh/SKILL.md) (`$vidyreel-zh`). Each folder is a complete skill. Both support films in any language.
 
 Python 3.9+ on macOS or Linux supports local and connected workflows. Updates of a ZIP installation use the GitHub CLI. Online commands require the project API and a project key from [your account](https://vidyreel.com/account/api).
@@ -83,16 +85,9 @@ python3 tools/stage_example.py examples/en/kids-science-moon "$ROOT"
 python3 "$VR" check "$ROOT" kids-science-moon
 ```
 
-## Verify, package and release
+## Verify and package
 
-Run `python3 -B -m unittest discover -s tests` and `python3 tools/package.py`.
-
-For maintainers:
-
-- The English scripts are the source. After editing them, run `python3 -B tools/sync_scripts.py` so the Chinese skill folder works on its own. Review both language guides together when commands or permissions change.
-- Every folder under `examples/en` and `examples/zh-CN` must pass `tests/test_examples.py`. Keep the people and stories fictional and say so in each example. The examples are the reference answers for the [agent checks](evals/README.md).
-- To release, run the “Build signed release candidate” workflow from main. Verify the attestation of both ZIP files, then attach both ZIP files and both JSON manifests to a GitHub release with a v-prefixed version tag.
-- After publishing, check the new version from a packaged installation with `check-update`. An unapproved version, a changed archive or a missing attestation must leave the existing installation intact.
+Run `python3 -B -m unittest discover -s tests` and `python3 tools/package.py`. Maintainers follow the last part of [AGENTS.md](AGENTS.md), which also holds the release steps.
 
 ## Credits
 
