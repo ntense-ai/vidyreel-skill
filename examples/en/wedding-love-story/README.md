@@ -1,5 +1,7 @@
 # Wedding love story
 
+![AI-generated concept cover](cover.jpg)
+
 A couple turn the story of how they met into a two-minute film for their wedding reception.
 
 ## Who it's for

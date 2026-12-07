@@ -1,5 +1,7 @@
 # A birthday song for Mum
 
+![AI-generated concept cover](cover.jpg)
+
 A song written for one person, with pictures, as a birthday present. You don't need to write lyrics or know anything about music.
 
 ## Who it's for

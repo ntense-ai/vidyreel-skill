@@ -4,7 +4,7 @@ description: 使用中文协助用户用 VidyReel 制作短片。适用于把想
 metadata:
   author: VidyReel
   python: ">=3.9"
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # VidyReel 中文版

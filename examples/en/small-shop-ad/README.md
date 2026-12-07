@@ -1,5 +1,7 @@
 # New in the shop
 
+![AI-generated concept cover](cover.jpg)
+
 A small pottery shop takes twenty seconds to say that new cups arrive on Saturday.
 
 ## Who it's for

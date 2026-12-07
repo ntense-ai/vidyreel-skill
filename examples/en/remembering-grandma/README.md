@@ -1,5 +1,7 @@
 # Remembering Gran: the allotment
 
+![AI-generated concept cover](cover.jpg)
+
 A year after Gran died, the family gets together and sees her and her allotment once more.
 
 ## Who it's for

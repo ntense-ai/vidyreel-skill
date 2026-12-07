@@ -1,5 +1,7 @@
 # Proposal film
 
+![AI-generated concept cover](cover.jpg)
+
 A film made for one viewer. She thinks it's a night at the cinema. When the last line comes up, you say it yourself.
 
 ## Who it's for

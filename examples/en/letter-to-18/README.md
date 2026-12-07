@@ -1,5 +1,7 @@
 # A letter to the future: for you at eighteen
 
+![AI-generated concept cover](cover.jpg)
+
 On her child's first birthday a mother writes a letter and turns it into a film, to be opened seventeen years later.
 
 ## Who it's for

@@ -33,7 +33,7 @@ class Examples(unittest.TestCase):
             for example in EXAMPLES:
                 with self.subTest(example=example.relative_to(ROOT).as_posix()):
                     listed = {name for name, _ in uses(example)}
-                    present = {path.name for path in example.iterdir()} - {"README.md", "intent.md"}
+                    present = {path.name for path in example.iterdir()} - {"README.md", "intent.md", "cover.jpg"}
                     self.assertEqual(listed, present)
                     readme = (example / "README.md").read_text(encoding="utf-8")
                     linked = set(re.findall(r"^\| \[([^\]]+)\]\(\1\) \|", readme, re.M))
@@ -54,7 +54,17 @@ class Examples(unittest.TestCase):
             linked = set(re.findall(rf"/tree/main/examples/{language}/([a-z0-9-]+)\)", guide))
             index = (ROOT / "examples" / language / "README.md").read_text(encoding="utf-8")
             indexed = set(re.findall(r"\]\(([a-z0-9-]+)/README\.md\)", index))
+            root_readme = ROOT / ("README.md" if language == "en" else "README.zh-CN.md")
+            gallery = root_readme.read_text(encoding="utf-8")
+            covers = re.findall(rf'<img src="examples/{language}/([a-z0-9-]+)/cover\.jpg"', gallery)
             folders = {path.name for path in EXAMPLES if path.parent.name == language}
+            self.assertCountEqual(covers, folders)
+            for folder in folders:
+                example = ROOT / "examples" / language / folder
+                target = f"examples/{language}/{folder}"
+                self.assertIn(f'<a href="{target}/README.md"><img src="{target}/cover.jpg"', gallery)
+                self.assertTrue((example / "cover.jpg").is_file())
+                self.assertIn("](cover.jpg)", (example / "README.md").read_text(encoding="utf-8"))
             self.assertEqual(linked, folders)
             self.assertEqual(indexed, folders)
 

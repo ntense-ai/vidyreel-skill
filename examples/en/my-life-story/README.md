@@ -1,5 +1,7 @@
 # My life story: forty years on the district
 
+![AI-generated concept cover](cover.jpg)
+
 A retired district nurse tells forty years of her working life in her own voice.
 
 ## Who it's for

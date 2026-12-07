@@ -1,5 +1,7 @@
 # My own lyrics: “Back to Millbrook”
 
+![AI-generated concept cover](cover.jpg)
+
 The lyrics are finished and the writer knows how the music should go. VidyReel sings them as written and adds the pictures.
 
 ## Who it's for

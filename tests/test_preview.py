@@ -95,6 +95,8 @@ class Preview(unittest.TestCase):
             text = path.read_text(encoding="utf-8")
             for link in re.findall(r'\]\(([^)]+)\)', text):
                 if not link.startswith("https://"):
-                    self.assertTrue((path.parent / link).is_file(), link)
+                    relative_path = link.partition("#")[0]
+                    target = path.parent / relative_path if relative_path else path
+                    self.assertTrue(target.is_file(), link)
             for sample in re.findall(r'```json\n(.*?)\n```', text, re.S):
                 json.loads(sample)

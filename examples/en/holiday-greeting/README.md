@@ -1,5 +1,7 @@
 # Holiday greeting
 
+![AI-generated concept cover](cover.jpg)
+
 A thirty-second Christmas message made on behalf of parents who don't film themselves, to send to the family group chat.
 
 ## Who it's for

@@ -4,7 +4,7 @@ description: Turn photos, recordings, scripts or a simple idea into a VidyReel f
 metadata:
   author: VidyReel
   python: ">=3.9"
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # VidyReel

@@ -1,5 +1,7 @@
 # Short drama: “The Last Bus”
 
+![AI-generated concept cover](cover.jpg)
+
 A two-minute story: the last bus on a wet night, a student who missed her stop, and a driver who says very little.
 
 ## Who it's for

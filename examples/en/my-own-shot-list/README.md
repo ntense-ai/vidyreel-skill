@@ -1,5 +1,7 @@
 # My own shot list: “Last Day”
 
+![AI-generated concept cover](cover.jpg)
+
 Every shot is already worked out. VidyReel is asked to film it as written, not to redesign it.
 
 ## Who it's for

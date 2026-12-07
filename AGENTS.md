@@ -74,7 +74,7 @@ This part is for agents and people who edit the skill. The rules in part 3 apply
 |---|---|
 | `skills/vidyreel/` | English skill: `SKILL.md`, `references/`, `scripts/`, `agents/` |
 | `skills/vidyreel-zh/` | Simplified Chinese skill with the same files |
-| `examples/en/`, `examples/zh-CN/` | One folder per example: `README.md`, `intent.md`, optional `script.md`, photos and recordings |
+| `examples/en/`, `examples/zh-CN/` | One folder per example: `README.md`, `intent.md`, optional `script.md`, photos and recordings, and gallery artwork (`cover.jpg`) |
 | `evals/README.md` | Checks of agent behaviour, with the examples as reference answers |
 | `tools/` | `package.py` builds the ZIP files, `sync_scripts.py` copies scripts to the Chinese edition, `stage_example.py` copies an example into a workspace |
 | `tests/` | Offline tests. They need no network and no credentials |
@@ -84,7 +84,7 @@ This part is for agents and people who edit the skill. The rules in part 3 apply
 - **Scripts.** The English scripts are the source. After editing them, run `python3 -B tools/sync_scripts.py`. Never edit the scripts in `skills/vidyreel-zh/scripts` directly. Use only the Python standard library and keep the code working on Python 3.9.
 - **Guides.** Change both editions in the same commit. Write each language naturally. The Chinese guide is not a line-by-line translation.
 - **Package contents.** `tools/package.py` ships a fixed list of files. When you add a file to a skill, add it to `FILES` there and to the expected set in `tests/test_preview.py`. Links inside a skill must point to files in the package or to `https://` addresses.
-- **Examples.** Every example exists in both languages, with its own names and story in each. The table in an example's `README.md` drives the tests and `tools/stage_example.py`: each file gets one row whose first cell is a Markdown link to that file with the file name as the link text, and a reference file's last cell ends with the use code in backticks, such as `` `character` ``. The brief must name every reference file. Each example must be listed in its language index, in the table in the matching root README and in `references/purposes.md`. People, stories, photos and recordings are fictional and AI-generated, and each example says so.
+- **Examples.** Every example exists in both languages, with its own names and story in each. The table in an example's `README.md` drives the tests and `tools/stage_example.py`: each input file gets one row whose first cell is a Markdown link to that file with the file name as the link text, and a reference file's last cell ends with the use code in backticks, such as `` `character` ``. The brief must name every reference file. Add a 16:9 concept cover as `cover.jpg` and show it above the example's file table. A cover is gallery artwork and stays outside the staging table. Each example must be listed in its language index, in the gallery in the matching root README and in `references/purposes.md`. People, stories, photos and recordings are fictional and AI-generated, and each example says so.
 - **Version.** Both `SKILL.md` files carry the same `version`. Raise it and add an entry to `CHANGELOG.md` for any change customers will notice.
 - **Private data.** Commit no project keys, tokens, customer names, customer files or real family photos. The local check must never print the text of a brief.
 

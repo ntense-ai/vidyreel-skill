@@ -1,5 +1,7 @@
 # Grandad and Nan, 1978
 
+![AI-generated concept cover](cover.jpg)
+
 A story an older relative always tells, made into a film. Nobody had a camera that evening. One old photo and a few sentences are enough for the family to see it.
 
 ## Who it's for

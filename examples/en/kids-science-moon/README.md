@@ -1,5 +1,7 @@
 # Children's science: “Why does the Moon change shape?”
 
+![AI-generated concept cover](cover.jpg)
+
 A question children often ask, turned into a ninety-second papercraft animation.
 
 ## Who it's for

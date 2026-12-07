@@ -1,5 +1,11 @@
 # Changes
 
+## 0.4.1
+
+- The English and Simplified Chinese READMEs now open with an agent install prompt and show a 14-film sample gallery each. Every cover opens its example brief and files.
+
+中英文首页新增可复制的安装提示和短片封面，每种语言各十四个示例。点击封面即可查看创意说明和素材。
+
 ## 0.4.0
 
 - The skill now starts from what the film is for. A new guide, “What the film is for”, covers wedding love stories, proposals, family history, life stories, remembrance, letters to the future, songs as gifts, greetings, children's stories, short dramas, explainers and small-shop videos. It says what to ask for each one.

@@ -1,5 +1,7 @@
 # Bedtime story: Daisy and the dragon who was afraid of the dark
 
+![AI-generated concept cover](cover.jpg)
+
 A child's own drawing walks into the story, and the child is the hero.
 
 ## Who it's for
