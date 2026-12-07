@@ -10,8 +10,8 @@
 
 | 文件 | 内容 | 选择的用途 |
 |---|---|---|
-| intent.md | 给 VidyReel 的说明 | 直接填写，不用上传 |
-| script.md | 全部对白 | 剧本 `script` |
+| [intent.md](intent.md) | 给 VidyReel 的说明 | 直接填写，不用上传 |
+| [script.md](script.md) | 全部对白 | 剧本 `script` |
 
 这个示例没有照片，也没有录音。
 

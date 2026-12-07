@@ -10,8 +10,8 @@ Parents who want a story made for their own child. All you need is one of your c
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| dragon-drawing.jpg | A child's crayon drawing | Let VidyReel decide `auto` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [dragon-drawing.jpg](dragon-drawing.jpg) | A child's crayon drawing | Let VidyReel decide `auto` |
 
 This example has no script and no recording. VidyReel writes the narration.
 

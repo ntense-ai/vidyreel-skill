@@ -10,8 +10,8 @@
 
 | 文件 | 内容 | 选择的用途 |
 |---|---|---|
-| intent.md | 给 VidyReel 的说明 | 直接填写，不用上传 |
-| dragon-drawing.jpg | 孩子画的蜡笔画 | 自动判断 `auto` |
+| [intent.md](intent.md) | 给 VidyReel 的说明 | 直接填写，不用上传 |
+| [dragon-drawing.jpg](dragon-drawing.jpg) | 孩子画的蜡笔画 | 自动判断 `auto` |
 
 这个示例没有剧本，也没有录音。旁白由 VidyReel 来写。
 

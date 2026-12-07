@@ -10,9 +10,9 @@
 
 | 文件 | 内容 | 选择的用途 |
 |---|---|---|
-| intent.md | 给 VidyReel 的说明 | 直接填写，不用上传 |
-| script.md | 外孙女写的旁白 | 剧本 `script` |
-| grandma.jpg | 外婆生前的照片 | 自动判断 `auto` |
+| [intent.md](intent.md) | 给 VidyReel 的说明 | 直接填写，不用上传 |
+| [script.md](script.md) | 外孙女写的旁白 | 剧本 `script` |
+| [grandma.jpg](grandma.jpg) | 外婆生前的照片 | 自动判断 `auto` |
 
 ## 这个示例展示了什么
 

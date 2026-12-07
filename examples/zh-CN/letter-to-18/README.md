@@ -10,9 +10,9 @@
 
 | 文件 | 内容 | 选择的用途 |
 |---|---|---|
-| intent.md | 给 VidyReel 的说明 | 直接填写，不用上传 |
-| script.md | 信的全文 | 剧本 `script` |
-| today.jpg | 妈妈抱着孩子的照片 | 人物外观 `character` |
+| [intent.md](intent.md) | 给 VidyReel 的说明 | 直接填写，不用上传 |
+| [script.md](script.md) | 信的全文 | 剧本 `script` |
+| [today.jpg](today.jpg) | 妈妈抱着孩子的照片 | 人物外观 `character` |
 
 ## 这个示例展示了什么
 

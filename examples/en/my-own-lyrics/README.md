@@ -10,8 +10,8 @@ Anyone who writes their own lyrics, or has a poem or a set of words handed down 
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| script.md | The complete lyrics, with section names | Script to follow `script` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [script.md](script.md) | The complete lyrics, with section names | Script to follow `script` |
 
 This example has no photos and no recordings.
 

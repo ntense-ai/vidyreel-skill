@@ -10,8 +10,8 @@
 
 | 文件 | 内容 | 选择的用途 |
 |---|---|---|
-| intent.md | 给 VidyReel 的说明 | 直接填写，不用上传 |
-| cups.jpg | 产品照片 | 标志或产品 `logo` |
+| [intent.md](intent.md) | 给 VidyReel 的说明 | 直接填写，不用上传 |
+| [cups.jpg](cups.jpg) | 产品照片 | 标志或产品 `logo` |
 
 这个示例没有剧本，也没有录音。
 

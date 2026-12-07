@@ -10,8 +10,8 @@
 
 | 文件 | 内容 | 选择的用途 |
 |---|---|---|
-| intent.md | 给 VidyReel 的说明 | 直接填写，不用上传 |
-| mom.jpg | 妈妈的一张生活照 | 人物外观 `character` |
+| [intent.md](intent.md) | 给 VidyReel 的说明 | 直接填写，不用上传 |
+| [mom.jpg](mom.jpg) | 妈妈的一张生活照 | 人物外观 `character` |
 
 这个示例没有剧本，也没有录音。歌词和音乐都由 VidyReel 来写。
 

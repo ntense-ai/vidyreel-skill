@@ -10,8 +10,8 @@ Anyone who wants to keep a family story: how your parents met, what your grandpa
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| family-1978.jpg | A family photo of five people from 1978 | Let VidyReel decide `auto` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [family-1978.jpg](family-1978.jpg) | A family photo of five people from 1978 | Let VidyReel decide `auto` |
 
 This example has no script and no recording.
 

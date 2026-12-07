@@ -10,9 +10,9 @@ Anyone who wants to remember someone they have lost, for an anniversary or a mem
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| script.md | Narration written by her granddaughter | Script to follow `script` |
-| grandma.jpg | A photo of Gran | Let VidyReel decide `auto` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [script.md](script.md) | Narration written by her granddaughter | Script to follow `script` |
+| [grandma.jpg](grandma.jpg) | A photo of Gran | Let VidyReel decide `auto` |
 
 ## What this example shows
 

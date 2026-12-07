@@ -35,6 +35,9 @@ class Examples(unittest.TestCase):
                     listed = {name for name, _ in uses(example)}
                     present = {path.name for path in example.iterdir()} - {"README.md", "intent.md"}
                     self.assertEqual(listed, present)
+                    readme = (example / "README.md").read_text(encoding="utf-8")
+                    linked = set(re.findall(r"^\| \[([^\]]+)\]\(\1\) \|", readme, re.M))
+                    self.assertEqual(linked, present | {"intent.md"})
                     brief = (example / "intent.md").read_text(encoding="utf-8")
                     self.assertLessEqual(len(brief), 2000)
                     for name in listed:

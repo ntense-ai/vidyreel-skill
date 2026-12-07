@@ -10,8 +10,8 @@ Anyone with a story in mind who wants to see it filmed. You need no actors and n
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| script.md | All of the dialogue | Script to follow `script` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [script.md](script.md) | All of the dialogue | Script to follow `script` |
 
 This example has no photos and no recordings.
 

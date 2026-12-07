@@ -10,11 +10,11 @@
 
 | 文件 | 内容 | 选择的用途 |
 |---|---|---|
-| intent.md | 给 VidyReel 的说明 | 直接填写，不用上传 |
-| script.md | 本人念的旁白稿，按年份分段 | 剧本 `script` |
-| now.jpg | 现在的照片 | 人物外观 `character` |
-| age-20.jpg | 二十岁时的老照片 | 自动判断 `auto` |
-| my-voice.wav | 本人的一小段录音 | 自动判断 `auto` |
+| [intent.md](intent.md) | 给 VidyReel 的说明 | 直接填写，不用上传 |
+| [script.md](script.md) | 本人念的旁白稿，按年份分段 | 剧本 `script` |
+| [now.jpg](now.jpg) | 现在的照片 | 人物外观 `character` |
+| [age-20.jpg](age-20.jpg) | 二十岁时的老照片 | 自动判断 `auto` |
+| [my-voice.wav](my-voice.wav) | 本人的一小段录音 | 自动判断 `auto` |
 
 ## 这个示例展示了什么
 

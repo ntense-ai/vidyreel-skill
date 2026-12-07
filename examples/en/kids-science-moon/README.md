@@ -10,7 +10,7 @@ Parents and teachers who want to explain one thing clearly to a child. All you n
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
 
 This example is a single file. It has no photos, script or recordings.
 

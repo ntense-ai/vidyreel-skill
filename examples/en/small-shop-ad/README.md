@@ -10,8 +10,8 @@ Anyone who wants a short video for their own small shop, craft or event. All you
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| cups.jpg | A photo of the product | Logo or product `logo` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [cups.jpg](cups.jpg) | A photo of the product | Logo or product `logo` |
 
 This example has no script and no recording.
 

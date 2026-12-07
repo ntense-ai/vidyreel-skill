@@ -10,9 +10,9 @@ Anyone who wants to send a greeting from the family at Christmas, New Year or a 
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| mom.jpg | A photo of Mum | Character look `character` |
-| dad.jpg | A photo of Dad | Character look `character` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [mom.jpg](mom.jpg) | A photo of Mum | Character look `character` |
+| [dad.jpg](dad.jpg) | A photo of Dad | Character look `character` |
 
 This example has no script file. There are only three spoken lines, so they are in the brief.
 

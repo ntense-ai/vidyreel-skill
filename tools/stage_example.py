@@ -6,7 +6,7 @@ import shutil
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-ROW = re.compile(r"^\| (\S+) \|.*`([a-z_]+)` \|$")
+ROW = re.compile(r"^\| \[([^\]]+)\]\(\1\) \|.*`([a-z_]+)` \|$")
 
 
 def uses(example):

@@ -10,11 +10,11 @@
 
 | 文件 | 内容 | 选择的用途 |
 |---|---|---|
-| intent.md | 给 VidyReel 的说明 | 直接填写，不用上传 |
-| script.md | 求婚的人念的旁白稿 | 剧本 `script` |
-| us.jpg | 两个人的自拍 | 人物外观 `character` |
-| tuanzi.jpg | 家里的猫 | 人物外观 `character` |
-| mo-voice.wav | 求婚的人的一小段录音 | 自动判断 `auto` |
+| [intent.md](intent.md) | 给 VidyReel 的说明 | 直接填写，不用上传 |
+| [script.md](script.md) | 求婚的人念的旁白稿 | 剧本 `script` |
+| [us.jpg](us.jpg) | 两个人的自拍 | 人物外观 `character` |
+| [tuanzi.jpg](tuanzi.jpg) | 家里的猫 | 人物外观 `character` |
+| [mo-voice.wav](mo-voice.wav) | 求婚的人的一小段录音 | 自动判断 `auto` |
 
 ## 这个示例展示了什么
 

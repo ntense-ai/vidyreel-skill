@@ -10,8 +10,8 @@ Anyone who wants to give something special for a birthday, Mother's Day, an anni
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| mom.jpg | An everyday photo of Mum | Character look `character` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [mom.jpg](mom.jpg) | An everyday photo of Mum | Character look `character` |
 
 This example has no script and no recording. VidyReel writes the lyrics and the music.
 

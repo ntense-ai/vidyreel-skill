@@ -10,9 +10,9 @@ Anyone who wants to leave a message for a child, a partner or themselves in the 
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| script.md | The full letter | Script to follow `script` |
-| today.jpg | A photo of mother and child | Character look `character` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [script.md](script.md) | The full letter | Script to follow `script` |
+| [today.jpg](today.jpg) | A photo of mother and child | Character look `character` |
 
 ## What this example shows
 

@@ -10,11 +10,11 @@ Anyone who wants to tell their own story at a wedding, an engagement party or an
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| script.md | The narration the bride reads | Script to follow `script` |
-| couple.jpg | A photo of the couple | Character look `character` |
-| bookshop.jpg | The bookshop where they met | Place or background `place` |
-| maya-voice.wav | A short recording of the bride | Let VidyReel decide `auto` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [script.md](script.md) | The narration the bride reads | Script to follow `script` |
+| [couple.jpg](couple.jpg) | A photo of the couple | Character look `character` |
+| [bookshop.jpg](bookshop.jpg) | The bookshop where they met | Place or background `place` |
+| [maya-voice.wav](maya-voice.wav) | A short recording of the bride | Let VidyReel decide `auto` |
 
 ## What this example shows
 

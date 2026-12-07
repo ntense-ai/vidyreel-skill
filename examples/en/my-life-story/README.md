@@ -10,11 +10,11 @@ Anyone who wants to keep their own life, or an older relative's, for the family.
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| script.md | The narration she reads, in dated parts | Script to follow `script` |
-| now.jpg | A photo of her today | Character look `character` |
-| age-20.jpg | An old photo of her at twenty | Let VidyReel decide `auto` |
-| dot-voice.wav | A short recording of her voice | Let VidyReel decide `auto` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [script.md](script.md) | The narration she reads, in dated parts | Script to follow `script` |
+| [now.jpg](now.jpg) | A photo of her today | Character look `character` |
+| [age-20.jpg](age-20.jpg) | An old photo of her at twenty | Let VidyReel decide `auto` |
+| [dot-voice.wav](dot-voice.wav) | A short recording of her voice | Let VidyReel decide `auto` |
 
 ## What this example shows
 

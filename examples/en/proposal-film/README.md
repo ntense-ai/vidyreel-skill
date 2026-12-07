@@ -10,11 +10,11 @@ Anyone planning a proposal who wants it to be a surprise. All you need is a phot
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| script.md | The narration read by the person proposing | Script to follow `script` |
-| us.jpg | A selfie of the couple | Character look `character` |
-| biscuit.jpg | Their dog | Character look `character` |
-| tom-voice.wav | A short recording of the person proposing | Let VidyReel decide `auto` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [script.md](script.md) | The narration read by the person proposing | Script to follow `script` |
+| [us.jpg](us.jpg) | A selfie of the couple | Character look `character` |
+| [biscuit.jpg](biscuit.jpg) | Their dog | Character look `character` |
+| [tom-voice.wav](tom-voice.wav) | A short recording of the person proposing | Let VidyReel decide `auto` |
 
 ## What this example shows
 

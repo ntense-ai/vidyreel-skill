@@ -10,8 +10,8 @@ People who make films themselves and already have a full shot list or a detailed
 
 | File | What it is | Use it as |
 |---|---|---|
-| intent.md | The brief for VidyReel | Typed in, not uploaded |
-| script.md | Six shots, with rough timings | Script to follow `script` |
+| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [script.md](script.md) | Six shots, with rough timings | Script to follow `script` |
 
 This example has no photos and no recordings.
 

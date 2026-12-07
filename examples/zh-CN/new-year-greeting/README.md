@@ -10,9 +10,9 @@
 
 | 文件 | 内容 | 选择的用途 |
 |---|---|---|
-| intent.md | 给 VidyReel 的说明 | 直接填写，不用上传 |
-| mom.jpg | 妈妈的照片 | 人物外观 `character` |
-| dad.jpg | 爸爸的照片 | 人物外观 `character` |
+| [intent.md](intent.md) | 给 VidyReel 的说明 | 直接填写，不用上传 |
+| [mom.jpg](mom.jpg) | 妈妈的照片 | 人物外观 `character` |
+| [dad.jpg](dad.jpg) | 爸爸的照片 | 人物外观 `character` |
 
 这个示例没有剧本文件。台词只有三句，直接写在说明里。
 

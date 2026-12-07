@@ -10,8 +10,8 @@
 
 | 文件 | 内容 | 选择的用途 |
 |---|---|---|
-| intent.md | 给 VidyReel 的说明 | 直接填写，不用上传 |
-| family-1978.jpg | 一九七八年的五人全家福 | 自动判断 `auto` |
+| [intent.md](intent.md) | 给 VidyReel 的说明 | 直接填写，不用上传 |
+| [family-1978.jpg](family-1978.jpg) | 一九七八年的五人全家福 | 自动判断 `auto` |
 
 这个示例没有剧本，也没有录音。
 
