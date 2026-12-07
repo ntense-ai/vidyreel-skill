@@ -4,6 +4,8 @@
 
 A two-minute story: the last bus on a wet night, a student who missed her stop, and a driver who says very little.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 Anyone with a story in mind who wants to see it filmed. You need no actors and no photos.
@@ -12,7 +14,7 @@ Anyone with a story in mind who wants to see it filmed. You need no actors and n
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 | [script.md](script.md) | All of the dialogue | Script to follow `script` |
 
 This example has no photos and no recordings.

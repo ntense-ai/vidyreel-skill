@@ -2,7 +2,7 @@
 
 [English](README.md) · 简体中文
 
-**把几张照片、一段录音、一份剧本或一个想法做成私人短片。** 告诉 AI 助手这部短片拍给谁看、想要什么感觉。场景、节奏和音乐交给 VidyReel 来安排。
+**把几张照片、一段录音、一份剧本或一个想法做成私人短片。** AI 助手用 VidyReel 技能帮你写创意说明和剧本。连接账号后，经你确认，助手就能提交给 VidyReel 制作，完成后也能帮你下载。制作短片可以全程通过助手，网页控制台按需使用。
 
 [浏览短片示例](#短片示例) · [下载技能](https://github.com/ntense-ai/vidyreel-skill/releases/latest)
 
@@ -11,7 +11,7 @@
 把下面这段话复制到 Claude、Codex、Antigravity 或其他支持技能的 AI 助手里。
 
 ```text
-请从 https://github.com/ntense-ai/vidyreel-skill.git 安装 skills/vidyreel-zh 目录中的中文技能，帮我做第一部短片。先给我看创意说明，等我确认后再提交制作。
+请从 https://github.com/ntense-ai/vidyreel-skill.git 安装 skills/vidyreel-zh 目录中的中文技能，帮我做第一部短片。先给我看创意说明，等我确认后再用这个技能提交制作。
 ```
 
 <details>
@@ -108,7 +108,7 @@ npx skills add https://github.com/ntense-ai/vidyreel-skill --skill vidyreel-zh
 
 ## 技能说明
 
-用 `$vidyreel-zh` 指定[中文技能](skills/vidyreel-zh/SKILL.md)，用 `$vidyreel` 指定[英文技能](skills/vidyreel/SKILL.md)。两个版本都能制作任意语言的短片。技能支持 macOS、Linux 和 Python 3.9 以上版本（含 3.9）。连接 VidyReel 时，请在[账号页面](https://vidyreel.com/account/api)创建项目密钥。AI 助手和维护者可查阅 [AGENTS.md](AGENTS.md)。
+用 `$vidyreel-zh` 指定[中文技能](skills/vidyreel-zh/SKILL.md)，用 `$vidyreel` 指定[英文技能](skills/vidyreel/SKILL.md)。两个版本都能制作任意语言的短片。技能支持 macOS、Linux 和 Python 3.9 以上版本（含 3.9）。创意说明可以先在本地写。准备提交制作时，用 [VidyReel 项目密钥](https://vidyreel.com/account/api)连接账号。AI 助手和维护者可查阅 [AGENTS.md](AGENTS.md)。
 
 ## 致谢
 

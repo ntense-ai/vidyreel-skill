@@ -4,6 +4,8 @@
 
 Every shot is already worked out. VidyReel is asked to film it as written, not to redesign it.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 People who make films themselves and already have a full shot list or a detailed prompt. Most people don't need to write this much. The other examples are enough.
@@ -12,7 +14,7 @@ People who make films themselves and already have a full shot list or a detailed
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 | [script.md](script.md) | Six shots, with rough timings | Script to follow `script` |
 
 This example has no photos and no recordings.

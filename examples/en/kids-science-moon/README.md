@@ -4,6 +4,8 @@
 
 A question children often ask, turned into a ninety-second papercraft animation.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 Parents and teachers who want to explain one thing clearly to a child. All you need is to decide who it's for and which facts to teach.
@@ -12,7 +14,7 @@ Parents and teachers who want to explain one thing clearly to a child. All you n
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 
 This example is a single file. It has no photos, script or recordings.
 

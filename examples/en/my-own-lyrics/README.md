@@ -4,6 +4,8 @@
 
 The lyrics are finished and the writer knows how the music should go. VidyReel sings them as written and adds the pictures.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 Anyone who writes their own lyrics, or has a poem or a set of words handed down in the family.
@@ -12,7 +14,7 @@ Anyone who writes their own lyrics, or has a poem or a set of words handed down 
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 | [script.md](script.md) | The complete lyrics, with section names | Script to follow `script` |
 
 This example has no photos and no recordings.

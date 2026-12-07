@@ -2,7 +2,7 @@
 
 English · [简体中文](README.zh-CN.md)
 
-**Turn a few photos, a voice note, a script or an idea into a private film.** Tell your AI assistant who it’s for and how it should feel. VidyReel works out the scenes, timing and music.
+**Make a private film from a few photos, a voice note, a script or an idea.** The VidyReel skill helps your AI assistant write the brief and any script. Once your account is connected, the assistant can submit the film to VidyReel with your approval and download it when ready. The web dashboard is optional for making films.
 
 [Browse the film samples](#film-samples) · [Download the skill](https://github.com/ntense-ai/vidyreel-skill/releases/latest)
 
@@ -11,7 +11,7 @@ English · [简体中文](README.zh-CN.md)
 Copy this into Claude, Codex, Antigravity or another AI agent that supports skills.
 
 ```text
-Install the English VidyReel skill at skills/vidyreel from https://github.com/ntense-ai/vidyreel-skill.git. Help me make my first film. Show me the brief and wait for my approval before submitting it.
+Install the English VidyReel skill at skills/vidyreel from https://github.com/ntense-ai/vidyreel-skill.git. Help me make my first film. Show me the brief and wait for my approval before using the skill to submit the film.
 ```
 
 <details>
@@ -108,7 +108,7 @@ Open a cover to see the film brief and any scripts or reference files. The cover
 
 ## Skill guide
 
-Use `$vidyreel` for [English](skills/vidyreel/SKILL.md) or `$vidyreel-zh` for [Simplified Chinese](skills/vidyreel-zh/SKILL.md). Either edition can make films in any language. The skill runs on macOS or Linux with Python 3.9+. Connecting to VidyReel uses a project key from [your account](https://vidyreel.com/account/api). See [AGENTS.md](AGENTS.md) for agent and maintainer instructions.
+Use `$vidyreel` for [English](skills/vidyreel/SKILL.md) or `$vidyreel-zh` for [Simplified Chinese](skills/vidyreel-zh/SKILL.md). Either edition can make films in any language. The skill runs on macOS or Linux with Python 3.9+. You can draft a film locally. To submit it, connect using a [VidyReel project key](https://vidyreel.com/account/api). See [AGENTS.md](AGENTS.md) for agent and maintainer instructions.
 
 ## Credits
 

@@ -4,6 +4,8 @@
 
 A thirty-second Christmas message made on behalf of parents who don't film themselves, to send to the family group chat.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 Anyone who wants to send a greeting from the family at Christmas, New Year or a birthday. Photos you have used before can be used again.
@@ -12,7 +14,7 @@ Anyone who wants to send a greeting from the family at Christmas, New Year or a 
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 | [mom.jpg](mom.jpg) | A photo of Mum | Character look `character` |
 | [dad.jpg](dad.jpg) | A photo of Dad | Character look `character` |
 

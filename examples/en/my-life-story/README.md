@@ -4,6 +4,8 @@
 
 A retired district nurse tells forty years of her working life in her own voice.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 Anyone who wants to keep their own life, or an older relative's, for the family. All you need is one or two photos and a few events written down by year.
@@ -12,7 +14,7 @@ Anyone who wants to keep their own life, or an older relative's, for the family.
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 | [script.md](script.md) | The narration she reads, in dated parts | Script to follow `script` |
 | [now.jpg](now.jpg) | A photo of her today | Character look `character` |
 | [age-20.jpg](age-20.jpg) | An old photo of her at twenty | Let VidyReel decide `auto` |

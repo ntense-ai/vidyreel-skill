@@ -1,5 +1,11 @@
 # Changes
 
+## 0.4.2
+
+- The project and example READMEs explain how the skill helps draft film content and submits approved films from the AI assistant once the customer connects their account. The web dashboard is optional for this workflow.
+
+中英文首页和示例说明了如何用技能准备短片内容，连接账号后由助手在你确认时提交制作。制作短片可以在助手里完成，网页控制台按需使用。
+
 ## 0.4.1
 
 - The English and Simplified Chinese READMEs now open with an agent install prompt and show a 14-film sample gallery each. Every cover opens its example brief and files.

@@ -4,6 +4,8 @@
 
 A story an older relative always tells, made into a film. Nobody had a camera that evening. One old photo and a few sentences are enough for the family to see it.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 Anyone who wants to keep a family story: how your parents met, what your grandparents were like when they were young, the house you grew up in. All you need is an old photo and what you remember.
@@ -12,7 +14,7 @@ Anyone who wants to keep a family story: how your parents met, what your grandpa
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 | [family-1978.jpg](family-1978.jpg) | A family photo of five people from 1978 | Let VidyReel decide `auto` |
 
 This example has no script and no recording.

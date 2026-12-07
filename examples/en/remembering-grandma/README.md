@@ -4,6 +4,8 @@
 
 A year after Gran died, the family gets together and sees her and her allotment once more.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 Anyone who wants to remember someone they have lost, for an anniversary or a memorial. All you need is one photo and a few small things you remember best.
@@ -12,7 +14,7 @@ Anyone who wants to remember someone they have lost, for an anniversary or a mem
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 | [script.md](script.md) | Narration written by her granddaughter | Script to follow `script` |
 | [grandma.jpg](grandma.jpg) | A photo of Gran | Let VidyReel decide `auto` |
 

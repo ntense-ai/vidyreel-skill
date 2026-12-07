@@ -4,6 +4,8 @@
 
 A couple turn the story of how they met into a two-minute film for their wedding reception.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 Anyone who wants to tell their own story at a wedding, an engagement party or an anniversary. All you need is a photo of the two of you, what happened, and what you want to say.
@@ -12,7 +14,7 @@ Anyone who wants to tell their own story at a wedding, an engagement party or an
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 | [script.md](script.md) | The narration the bride reads | Script to follow `script` |
 | [couple.jpg](couple.jpg) | A photo of the couple | Character look `character` |
 | [bookshop.jpg](bookshop.jpg) | The bookshop where they met | Place or background `place` |

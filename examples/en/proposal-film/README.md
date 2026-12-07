@@ -4,6 +4,8 @@
 
 A film made for one viewer. She thinks it's a night at the cinema. When the last line comes up, you say it yourself.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 Anyone planning a proposal who wants it to be a surprise. All you need is a photo of the two of you and a few small moments only you two know.
@@ -12,7 +14,7 @@ Anyone planning a proposal who wants it to be a surprise. All you need is a phot
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 | [script.md](script.md) | The narration read by the person proposing | Script to follow `script` |
 | [us.jpg](us.jpg) | A selfie of the couple | Character look `character` |
 | [biscuit.jpg](biscuit.jpg) | Their dog | Character look `character` |

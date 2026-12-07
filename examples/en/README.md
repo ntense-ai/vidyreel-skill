@@ -6,6 +6,8 @@ Each folder holds everything that goes into one film: a brief in `intent.md`, an
 
 You don't have to be a director or a musician. Say what the film is for, who is in it, what happens and how it should feel. That is enough.
 
+Ask your AI assistant to use the VidyReel skill with any of these examples. It can help write your brief and script, submit the film with your approval after you connect your account, and download it when ready. The web dashboard is optional.
+
 ## For family and for yourself
 
 | Example | Purpose | Reference files |

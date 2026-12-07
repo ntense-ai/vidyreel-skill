@@ -4,6 +4,8 @@
 
 A child's own drawing walks into the story, and the child is the hero.
 
+Ask your AI assistant to use the VidyReel skill to adapt this brief and help write any script. Once your account is connected, the assistant can submit the film with your approval and download it when ready. The web dashboard is optional for this workflow.
+
 ## Who it's for
 
 Parents who want a story made for their own child. All you need is one of your child's drawings and a small worry the story could help with, such as the dark, brushing teeth or the first day at nursery.
@@ -12,7 +14,7 @@ Parents who want a story made for their own child. All you need is one of your c
 
 | File | What it is | Use it as |
 |---|---|---|
-| [intent.md](intent.md) | The brief for VidyReel | Typed in, not uploaded |
+| [intent.md](intent.md) | Film brief | The skill helps you draft it and sends its text when you approve film creation |
 | [dragon-drawing.jpg](dragon-drawing.jpg) | A child's crayon drawing | Let VidyReel decide `auto` |
 
 This example has no script and no recording. VidyReel writes the narration.
